@@ -1,5 +1,7 @@
 # Ex03 Time Table
-## Date:
+## Date:02-12-2026
+## REG:26000807
+##Name: Tejaswini T
 
 ## AIM
 To write a html webpage page to display your slot timetable.
@@ -27,6 +29,7 @@ Execute the program using runserver command.
 
 
 ## OUTPUT
+<img width="1426" height="495" alt="image" src="https://github.com/user-attachments/assets/6a4ac503-6677-4e71-b405-5c9dd58dfcfc" />
 
 
 ## RESULT
