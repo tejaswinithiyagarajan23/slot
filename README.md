@@ -1,4 +1,6 @@
-# Ex03 Time Table
+# EX03 Timetable
+=======
+
 ## Date:02-12-2024
 ## reg:26000807
 ## name: Tejaswini T
@@ -98,6 +100,7 @@ DOCTYPE html>
 ```
 
 ## OUTPUT
+<img width="1426" height="495" alt="image" src="https://github.com/user-attachments/assets/6a4ac503-6677-4e71-b405-5c9dd58dfcfc" />
 
 ![alt text](image.png)
 ## RESULT
