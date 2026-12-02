@@ -1,5 +1,7 @@
 # Ex03 Time Table
-## Date:
+## Date:02-12-2024
+## reg:26000807
+## name: Tejaswini T
 
 ## AIM
 To write a html webpage page to display your slot timetable.
